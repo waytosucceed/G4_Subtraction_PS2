@@ -1,0 +1,218 @@
+{
+  "heading": "G4_Subtraction Without And With Borrowing Over",
+  "topics": [
+    {
+        "heading": "Subtraction Without And With Borrowing Over",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Sophie checked the apples on the shelf before and after customers bought some.<br>Subtract using the vertical method to find how many apples are left."
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": ["Th","H","T","O"],
+    "top": ["8","6","5","8"],
+    "bottom": [null,"3", "3", "8"],
+    "result": ["_","_","_","_"]
+  },
+  "input": ["","","",""],
+  "answer": ["8","3","2","0"]
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Sophie noted the change in the number of oranges after a busy morning of sales.<br>Subtract using the vertical method to find how many oranges are left."
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": ["Th","H","T","O"],
+    "top": ["6","5","5","4"],
+    "bottom": ["4","2", "1", "0"],
+    "result": ["_","_","_","_"]
+  },
+  "input": ["","","",""],
+  "answer": ["2","3","4","4"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "The boxes of cereal were counted at the start and end of the day.<br>Subtract using the vertical method to find how many cereals are left."
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": ["Th","H","T","O"],
+    "top": ["7","9","8","9"],
+    "bottom": ["6","2", "1", "2"],
+    "result": ["_","_","_","_"]
+  },
+  "input": ["","","",""],
+  "answer": ["1","7","7","7"]
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Sophie subtracts the number of apples sold from the total apples on the shelf.<br>The subtraction shown correctly gives the number of apples left.\nIs her statement true or false?"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/19.png"
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Sophie checks her subtraction while updating the juice cartons shelf.<br>The subtraction shown does not correctly show how many cartons are left.\nIs her statement true or false?"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/20.png"
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Sophie reviews her subtraction for the snack packet shelf.<br>The subtraction shown is done correctly in every place value.\nIs this statement true or false?"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/21.png"
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Sophie notices one mistake while subtracting the number of water bottles sold.<br>One step in the vertical subtraction is incorrect.\nWhich place value has mistakes?"
+    ],
+    "options": [
+      { "text": "Ones place" },
+      { "text": "Tens place" },
+      { "text": "Hundreds place" },
+      { "text": "Thousands place" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/22.png"
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "While checking the bakery section, Sophie finds an error in a vertical subtraction.<br>One step in the subtraction is wrong.\nWhich place value has the mistake?"
+    ],
+    "options": [
+      { "text": "Ones place" },
+      { "text": "Tens place" },
+      { "text": "Hundreds place" },
+      { "text": "Thousands place" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/23.png"
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "One of Sophie’s subtraction records has missing digits.<br>Find the values of P and Q that make the subtraction correct."
+    ],
+    "options": [
+      { "text": "1 and 4" },
+      { "text": "2 and 3" },
+      { "text": "3 and 5" },
+      { "text": "4 and 3" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/24.png"
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Sophie checks another subtraction where two digits are missing.<br>Find the values of P and Q."
+    ],
+    "options": [
+      { "text": "2 and 4" },
+      { "text": "3 and 5" },
+      { "text": "1 and 6" },
+      { "text": "2 and 3" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/25.png"
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Sophie asks Jack and Darcy to subtract the number of cereal boxes sold.<br>Both students get different answers.\nWhose solution is right?"
+    ],
+    "options": [
+      { "text": "Jack" },
+      { "text": "Darcy" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/26.png"
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "To double-check the stock, Sophie asks two students to solve another subtraction.<br>They use different methods and get different answers.\nWhose solution is right?"
+    ],
+    "options": [
+      { "text": "Jack" },
+      { "text": "Darcy" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/27.png"
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Sophie forgot to record the starting number of items on one shelf.<br>Find the missing number that makes the subtraction correct."
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": ["_","_",null,null],
+    "top": ["_","_","_","_"],
+    "bottom": ["2","8", "9", "1"],
+    "result": ["1","9","8","0"]
+  },
+  "input": ["","","",""],
+  "answer": ["4","8","7","1"]
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "The starting stock for another shelf is missing in Sophie’s record.<br>Find the missing number."
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": ["_","_",null,null],
+    "top": ["_","_","_","_"],
+    "bottom": ["4","0", "9", "0"],
+    "result": ["3","9","8","2"]
+  },
+  "input": ["","","",""],
+  "answer": ["8","0","7","2"]
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Sophie checks the final shelf but the starting number is not written<br>Find the missing number in the subtraction."
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": ["_",null,null,null],
+    "top": ["_","_","_","_"],
+    "bottom": ["2","9", "5", "0"],
+    "result": ["5","2","4","3"]
+  },
+  "input": ["","","",""],
+  "answer": ["8","1","9","3"]
+  }
+]
+
+
+      }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "heading": "G4_Subtraction Without Borrowing Over",
+  "topics": [
+    {
+        "heading": "Subtraction Without Borrowing Over",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Sophie had 853 notebooks on a shelf.<br>She sold 421 notebooks during the day.<br>How many notebooks are left?"
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": ["H","T","O"],
+    "top": ["8","5","3"],
+    "bottom": ["4", "2", "1"],
+    "result": ["_","_","_"]
+  },
+  "input": ["","",""],
+  "answer": ["4","3","2"]
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "On another shelf, Sophie stocked 764 pencils.<br>By the end of the day, 352 pencils were sold.<br>Find the number of pencils remaining."
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": ["H","T","O"],
+    "top": ["7","6","4"],
+    "bottom": ["3", "5", "2"],
+    "result": ["_","_","_"]
+  },
+  "input": ["","",""],
+  "answer": ["4","1","2"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Sophie counted 960 storybooks on a shelf in the morning.<br>After selling 240 storybooks, how many storybooks are still there?"
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": ["H","T","O"],
+    "top": ["9","6","0"],
+    "bottom": ["2", "4", "0"],
+    "result": ["_","_","_"]
+  },
+  "input": ["","",""],
+  "answer": ["7","2","0"]
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "On another shelf, Sophie stocked 804 pencils.<br>By the end of the day, 302 pencils were sold.<br>Find the number of pencils remaining."
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": ["H","T","O"],
+    "top": ["8","0","4"],
+    "bottom": ["3", "0", "2"],
+    "result": ["_","_","_"]
+  },
+  "input": ["","",""],
+  "answer": ["5","0","2"]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Sophie sold 284 notebooks from a shelf.<br>After checking, 415 notebooks were still left.<br>What was the starting number of notebooks?"
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": ["H","T","O"],
+    "top": ["_","_","_"],
+    "bottom": ["2", "8", "4"],
+    "result": ["4","1","5"]
+  },
+  "input": ["","",""],
+  "answer": ["6","9","9"]
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "On another shelf, Sophie sold 321 pencils.<br>She found that 337 pencils were remaining.<br>Find the total number of pencils she had at first."
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": ["H","T","O"],
+    "top": ["_","_","_"],
+    "bottom": ["3", "2", "1"],
+    "result": ["3","3","7"]
+  },
+  "input": ["","",""],
+  "answer": ["6","5","8"]
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Sophie sold 243 storybooks during the day.<br>At the end, 122 storybooks were still there.<br>What was the starting stock of storybooks?"
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": ["H","T","O"],
+    "top": ["_","_","_"],
+    "bottom": ["2", "4", "3"],
+    "result": ["1","2","2"]
+  },
+  "input": ["","",""],
+  "answer": ["3","6","5"]
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Sophie is checking a shelf of notebooks.<br>Some digits are missing in her subtraction record.<br>Help her complete the subtraction."
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": ["H","T","O"],
+    "top": ["7","_","4"],
+    "bottom": ["3", "1", "_"],
+    "result": ["_","3","2"]
+  },
+  "input": ["","",""],
+  "answer": ["4","2","4"]
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "On another shelf, Sophie checks the pencil stock.<br>Some digits are not written clearly.<br>Find the missing digits."
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": ["H","T","O"],
+    "top": ["_","8","6"],
+    "bottom": ["4", "_", "2"],
+    "result": ["4","4","_"]
+  },
+  "input": ["","",""],
+  "answer": ["8","4","4"]
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Sophie checks the storybooks on a shelf.<br>Three digits are missing in the calculation.<br>Complete the subtraction."
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": ["H","T","O"],
+    "top": ["9","5","_"],
+    "bottom": ["_", "3", "1"],
+    "result": ["6","_","4"]
+  },
+  "input": ["","",""],
+  "answer": ["5","3","2"]
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Sophie is checking the notebook shelf.<br>Two digits are missing in her subtraction.<br>Find the values of P and Q."
+    ],
+    "options": [
+      { "text": "P = 7, Q = 3" },
+      { "text": "P = 8, Q = 3" },
+      { "text": "P = 5, Q = 4" },
+      { "text": "P = 8, Q = 5" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/46.png"
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Sophie is checking the pencil shelf.<br>Two digits are missing in her subtraction.<br>Find the values of P and Q."
+    ],
+    "options": [
+      { "text": "P = 2, Q = 5" },
+      { "text": "P = 3, Q = 4" },
+      { "text": "P = 4, Q = 5" },
+      { "text": "P = 2, Q = 3" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/47.png"
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Sophie is checking the storybook shelf.<br>Some digits are missing in her subtraction.<br>Find the values of P and Q."
+    ],
+    "options": [
+      { "text": "P = 3, Q = 7" },
+      { "text": "P = 4, Q = 6" },
+      { "text": "P = 4, Q = 7" },
+      { "text": "P = 5, Q = 7" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/48.png"
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Sophie is checking the notebook stock on a shelf.<br>Two students solve the same subtraction to help her.<br>Who is correct?"
+    ],
+    "options": [
+      { "text": "Liam" },
+      { "text": "Olivia" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/49.png"
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Sophie is checking the pencil stock on another shelf.<br>Two students find the difference in different ways.<br>Who is correct?"
+    ],
+    "options": [
+      { "text": "Jack" },
+      { "text": "Emily" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/50.png"
+  }
+]
+
+
+      }
+  ]
+}
